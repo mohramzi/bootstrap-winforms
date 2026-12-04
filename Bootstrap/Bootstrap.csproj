@@ -1,0 +1,41 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net10.0-windows</TargetFramework>
+		<Nullable>disable</Nullable>
+		<UseWindowsForms>true</UseWindowsForms>
+		<ImplicitUsings>enable</ImplicitUsings>
+
+		<!-- Metadata Paket NuGet -->
+		<PackageId>Bootstrap.WinForms</PackageId>
+		<Version>1.0.0</Version>
+		<Authors>Bootstrap.WinForms Contributors</Authors>
+		<Company>Bootstrap.WinForms</Company>
+		<Product>Bootstrap WinForms Controls</Product>
+		<Description>Modern Bootstrap-styled UI control library for .NET Windows Forms applications, featuring Light/Dark theme management, custom forms, dialogs, tables, pagination, and responsive controls.</Description>
+		<PackageTags>winforms;bootstrap;ui;controls;design;theme;darkmode;dotnet</PackageTags>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<PackageProjectUrl>https://github.com</PackageProjectUrl>
+		<RepositoryUrl>https://github.com.git</RepositoryUrl>
+		<RepositoryType>git</RepositoryType>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<None Include="..\README.md" Pack="true" PackagePath="\" />
+	</ItemGroup>
+	
+	<ItemGroup>
+		<Compile Update="Controls\BootstrapStepper.cs">
+			<SubType>Component</SubType>
+		</Compile>
+		<Compile Update="Controls\BootstrapToolTip.cs">
+			<SubType>Component</SubType>
+		</Compile>
+		<Compile Update="BootstrapThemeManager.cs">
+			<SubType>Component</SubType>
+		</Compile>
+	</ItemGroup>
+
+</Project>
